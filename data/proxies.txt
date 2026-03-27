@@ -1,0 +1,2 @@
+# Proxies - one per line (host:port or http://host:port)
+# Add your proxies for rotation

@@ -1,0 +1,30 @@
+{
+  "general": {
+    "max_threads": 10,
+    "timeout": 30,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "retry_count": 3,
+    "delay_between_requests": 1.0,
+    "shuffle_targets": false
+  },
+  "stealth": {
+    "use_tor": false,
+    "use_proxies": false,
+    "rotate_user_agent": true,
+    "delay_min": 1.0,
+    "delay_max": 3.0
+  },
+  "output": {
+    "save_json": true,
+    "save_csv": true,
+    "json_path": "data/results/results.jsonl",
+    "csv_path": "data/results/results.csv",
+    "log_level": "INFO"
+  },
+  "modules": {
+    "file_checker": {
+      "enabled": true,
+      "timeout": 10
+    }
+  }
+}

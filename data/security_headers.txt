@@ -1,0 +1,9 @@
+# Recommended security headers for WordPress
+# Reference for remediation recommendations
+Strict-Transport-Security
+X-Content-Type-Options
+X-Frame-Options
+Content-Security-Policy
+X-XSS-Protection
+Referrer-Policy
+Permissions-Policy

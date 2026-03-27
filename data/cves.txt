@@ -1,0 +1,12 @@
+# WordPress CVEs: CVE_ID|affected_versions|description
+CVE-2023-38000|6.0 - 6.2|Stored XSS in Media Library
+CVE-2022-21661|5.8 - 6.0.2|SQL injection in WP_Query
+CVE-2022-21662|5.8 - 6.0.2|Stored XSS in Comment
+CVE-2021-34646|5.7 - 5.8|Object injection
+CVE-2021-39200|5.4 - 5.8|XSS in REST API
+CVE-2019-11358|5.0 - 5.1.1|jQuery XSS
+CVE-2018-20148|5.0|PHPMailer
+CVE-2017-5487|4.7|REST API user enumeration
+CVE-2016-1563|4.4|Plugin directory traversal
+CVE-2015-5734|4.2|CSRF
+CVE-2014-0166|4.0|Heartbleed (OpenSSL)

@@ -1,0 +1,7 @@
+# Authorization and scope documentation for security assessments
+# Keep a record of authorized testing scope (dates, scope, contact).
+# Example:
+# Scope: example.com and subdomains
+# Authorized by: [Name/Company]
+# Date: YYYY-MM-DD
+# Contact: security@example.com

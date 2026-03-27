@@ -1,0 +1,6 @@
+# Testing scope documentation
+# Document which targets and systems are in scope for the assessment.
+# Example:
+# In scope: https://example.com (production)
+# Out of scope: payment processing, third-party APIs unless explicitly agreed
+# Methods: Non-destructive scanning and vulnerability detection only

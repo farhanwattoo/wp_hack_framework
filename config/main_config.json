@@ -1,0 +1,20 @@
+{
+  "framework": {
+    "name": "wp_framework",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "targets_file": "data/targets.txt",
+    "results_dir": "data/results",
+    "module_configs_dir": "config/module_configs",
+    "fingerprints_file": "config/fingerprints.json"
+  },
+  "modules": {
+    "enabled": [],
+    "disabled": []
+  },
+  "runtime": {
+    "max_targets": 0,
+    "stop_on_error": false
+  }
+}
